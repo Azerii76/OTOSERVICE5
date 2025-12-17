@@ -1,0 +1,54 @@
+[
+    {
+        "merged": "com.example.otoservice.app-merged_res-41:/layout_activity_permissions_setup.xml.flat",
+        "source": "com.example.otoservice.app-main-43:/layout/activity_permissions_setup.xml"
+    },
+    {
+        "merged": "com.example.otoservice.app-merged_res-41:/drawable_ic_launcher_background.xml.flat",
+        "source": "com.example.otoservice.app-main-43:/drawable/ic_launcher_background.xml"
+    },
+    {
+        "merged": "com.example.otoservice.app-merged_res-41:/layout_activity_main.xml.flat",
+        "source": "com.example.otoservice.app-main-43:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.example.otoservice.app-merged_res-41:/layout_fragment_location.xml.flat",
+        "source": "com.example.otoservice.app-main-43:/layout/fragment_location.xml"
+    },
+    {
+        "merged": "com.example.otoservice.app-merged_res-41:/layout_item_permission.xml.flat",
+        "source": "com.example.otoservice.app-main-43:/layout/item_permission.xml"
+    },
+    {
+        "merged": "com.example.otoservice.app-merged_res-41:/layout_item_selected_app.xml.flat",
+        "source": "com.example.otoservice.app-main-43:/layout/item_selected_app.xml"
+    },
+    {
+        "merged": "com.example.otoservice.app-merged_res-41:/xml_accessibility_service_config.xml.flat",
+        "source": "com.example.otoservice.app-main-43:/xml/accessibility_service_config.xml"
+    },
+    {
+        "merged": "com.example.otoservice.app-merged_res-41:/layout_activity_license_activation.xml.flat",
+        "source": "com.example.otoservice.app-main-43:/layout/activity_license_activation.xml"
+    },
+    {
+        "merged": "com.example.otoservice.app-merged_res-41:/xml_data_extraction_rules.xml.flat",
+        "source": "com.example.otoservice.app-main-43:/xml/data_extraction_rules.xml"
+    },
+    {
+        "merged": "com.example.otoservice.app-merged_res-41:/xml_backup_rules.xml.flat",
+        "source": "com.example.otoservice.app-main-43:/xml/backup_rules.xml"
+    },
+    {
+        "merged": "com.example.otoservice.app-merged_res-41:/layout_fragment_app_selection.xml.flat",
+        "source": "com.example.otoservice.app-main-43:/layout/fragment_app_selection.xml"
+    },
+    {
+        "merged": "com.example.otoservice.app-merged_res-41:/layout_fragment_settings.xml.flat",
+        "source": "com.example.otoservice.app-main-43:/layout/fragment_settings.xml"
+    },
+    {
+        "merged": "com.example.otoservice.app-merged_res-41:/layout_item_permission_simple.xml.flat",
+        "source": "com.example.otoservice.app-main-43:/layout/item_permission_simple.xml"
+    }
+]

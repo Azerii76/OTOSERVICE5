@@ -1,0 +1,38 @@
+[
+    {
+        "merged": "com.example.otoservice.app-mergeDebugResources-40:/layout/fragment_settings.xml",
+        "source": "com.example.otoservice.app-main-43:/layout/fragment_settings.xml"
+    },
+    {
+        "merged": "com.example.otoservice.app-mergeDebugResources-40:/layout/item_permission_simple.xml",
+        "source": "com.example.otoservice.app-main-43:/layout/item_permission_simple.xml"
+    },
+    {
+        "merged": "com.example.otoservice.app-mergeDebugResources-40:/layout/item_selected_app.xml",
+        "source": "com.example.otoservice.app-main-43:/layout/item_selected_app.xml"
+    },
+    {
+        "merged": "com.example.otoservice.app-mergeDebugResources-40:/layout/fragment_location.xml",
+        "source": "com.example.otoservice.app-main-43:/layout/fragment_location.xml"
+    },
+    {
+        "merged": "com.example.otoservice.app-mergeDebugResources-40:/layout/activity_main.xml",
+        "source": "com.example.otoservice.app-main-43:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.example.otoservice.app-mergeDebugResources-40:/layout/activity_permissions_setup.xml",
+        "source": "com.example.otoservice.app-main-43:/layout/activity_permissions_setup.xml"
+    },
+    {
+        "merged": "com.example.otoservice.app-mergeDebugResources-40:/layout/fragment_app_selection.xml",
+        "source": "com.example.otoservice.app-main-43:/layout/fragment_app_selection.xml"
+    },
+    {
+        "merged": "com.example.otoservice.app-mergeDebugResources-40:/layout/activity_license_activation.xml",
+        "source": "com.example.otoservice.app-main-43:/layout/activity_license_activation.xml"
+    },
+    {
+        "merged": "com.example.otoservice.app-mergeDebugResources-40:/layout/item_permission.xml",
+        "source": "com.example.otoservice.app-main-43:/layout/item_permission.xml"
+    }
+]
